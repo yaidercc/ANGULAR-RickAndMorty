@@ -1,0 +1,31 @@
+<aside class="sidebar h-screen">
+    <div class="overflow-scroll">
+        <div class="sidebar-section">
+            <div class="sidebar-label">Estado</div>
+
+            @for (item of this.characterStatus(); track $index) {
+            <div class="sidebar-item" [class.active]="this.selectedStatus() === item.label"
+                (click)="selectStatus(item.label)">
+                <div class="sidebar-dot" [style.background]="item.color"></div>
+                {{item.label}}
+                <span class="sidebar-badge">{{item.count}}</span>
+            </div>
+            }
+
+        </div>
+
+        <div class="sidebar-section">
+            <div class="sidebar-label">Specie</div>
+            @for (item of this.charactersSpecies(); track $index) {
+            <div class="sidebar-item" [class.active]="this.selectedSpecie() === item.label"
+                (click)="selectSpecie(item.label)">
+                <div class="sidebar-dot"></div>
+                {{item.label}}
+                <span class="sidebar-badge">{{item.count}}</span>
+            </div>
+            }
+
+        </div>
+
+    </div>
+</aside>

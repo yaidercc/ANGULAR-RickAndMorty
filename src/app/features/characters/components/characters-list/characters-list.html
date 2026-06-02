@@ -1,0 +1,5 @@
+<div class="cards-grid h-96 overflow-hidden overflow-y-scroll" (scroll)="onScroll()" #groupDiv>
+    @for (item of characterList(); track $index) {
+    <app-character-item [character]="item" />
+    }
+</div>

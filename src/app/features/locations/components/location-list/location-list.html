@@ -1,0 +1,5 @@
+<div class="cards-grid h-96 overflow-hidden overflow-y-scroll">
+    @for (item of locationService.locations(); track $index) {
+        <app-location-item [location]="item" />
+    }
+</div>

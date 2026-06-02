@@ -1,0 +1,13 @@
+<div class="content">
+  <div class="page-wrapper">
+    <div class="locations-container">
+      <div class="locations">
+        <app-location-list />
+      </div>
+      <div class="citizens">
+        <h3>{{locationService.location()}}</h3>
+        <app-characters-list [characterList]="locationService.residents()" />
+      </div>
+    </div>
+  </div>
+</div>

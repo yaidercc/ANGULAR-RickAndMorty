@@ -1,0 +1,15 @@
+<nav class="navbar">
+    <div class="navbar-brand">
+      <div class="portal-icon"></div>
+      RM Explorer
+    </div>
+    <div class="navbar-search">
+      <input type="text" placeholder="Buscar personaje..." (input)="characterService.loadCharacters(1,'?name='+txtSearch.value)" #txtSearch>
+    </div>
+    <div class="navbar-actions">
+      <a [routerLink]="['/characters']" routerLinkActive="active" [routerLinkActiveOptions]="{exact: true}" class="nav-btn active">Characters</a>
+      <a [routerLink]="['/locations']" routerLinkActive="active" [routerLinkActiveOptions]="{exact: true}" class="nav-btn">Locations</a>
+    </div>
+  </nav>
+
+  
